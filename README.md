@@ -12,7 +12,7 @@ Example: `rotate_word("logic")` -> "ogicl"
 The following functions were used in this problem:
 - `text[1:]` - this is a string slicing function which indicates that the index 1 through the end will be extracted as the ":" means no specific characters but until the end of the string. This is to ensure that the string would remain in order.
 - `text[0]` - this function declares the first component of the string.
-- `+` - this function is used to combine the **text[1:]** then **text[0]** to perform the task of putting the first component at the last order.
+- `+` - this operator is used to combine the **text[1:]** then **text[0]** to perform the task of putting the first component at the last order.
 
 These functions were combined in order to perform:
 ```python
@@ -33,9 +33,9 @@ The function must:
 Example: `make_username("Ada", "Lovelace")` -> "ada.lovelace"
 
 The following functions were used in this problem:
-- `.lower()` - this function is used to convert all letters from the word that will be given inside the parenthesis() into lowercase.
-- `.replace(" ", "")` - this function is used to remove all spaces from the given first and last names.
-- `+"."+` - this function is used to combine the first and last name by adding a dot between them.
+- `.lower()` - this function is used to convert all letters from the word that will be given inside the parenthesis() into **lowercase**.
+- `.replace(" ", "")` - this built-in function is used to **remove all spaces** from the given first and last names.
+- `+"."+` - this operator is used to combine the **first** and **last name** by adding a dot between them.
 
 These functions were combined in order to perform:
 ```python
@@ -60,8 +60,8 @@ The elements in middle must remain in their original order. Do not modify the in
 Example: `swap_bookends([1, 2, 3, 4, 5, 6,])` -> "[6, 2, 3, 4, 5, 1]"
 
 The following functions were used in this problem:
-- `first, *middle, last = items` - this function is used to 
-- `last, *middle, first` -
+- `first, *middle, last = items` - this function is used to extract the first element, the middle elements as the asterisk collects the middle elements into a single sublist, and the last element from the list.
+- `last, *middle, first` - this function is used to combine and construct the new list with the swapped first and last elements.
 
 These functions were combined in order to perform:
 ```python
@@ -74,4 +74,4 @@ swap_bookends([" "])
 
 Thank you for reading!
 
-To see the main phyton program, click this link
+To see the main phyton program, click this [link]
