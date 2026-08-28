@@ -75,3 +75,10 @@ swap_bookends([" "])
 Thank you for reading!
 
 To see the main phyton program, click this [link](https://github.com/samanthaelvambuena-rgb/ELVAMBUENA_2ECE-D_PA1/blob/main/PA1_ELVAMBUENA.ipynb) and download.
+
+### HISTORY
+August 28, 2026 - Final touches made the final improvements and corrections to the code and README.
+
+August 26, 2026 - README structure Created the overall structure and organization of the README.
+
+August 25, 2026 - Initial commit Created the initial code and implemented the main functionality of the project.
