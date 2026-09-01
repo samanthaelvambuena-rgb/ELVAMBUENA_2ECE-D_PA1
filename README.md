@@ -2,7 +2,7 @@
 **Made by: Samantha B. Elvambuena | 2ECE-D**
 
 This contains the Programming Assignment 1 for our course "Advance Computer Programming" this A.Y. 2026-2027.
-This project covers three phyton problems relevant to the Module 1 - Base Computing with Phyton
+This project covers three python problems relevant to the Module 1 - Base Computing with Python
 
 ## Objectives of the Experiment
 > At the end of this laboratory activity, the student should be able to:
@@ -127,10 +127,10 @@ swap_bookends(["red", "green", "blue"])
 
 Thank you for reading!
 
-To see the main phyton program, click this [link](https://github.com/samanthaelvambuena-rgb/ELVAMBUENA_2ECE-D_PA1/blob/main/PA1_ELVAMBUENA.ipynb) and download.
+To see the main python program, click this [link](https://github.com/samanthaelvambuena-rgb/ELVAMBUENA_2ECE-D_PA1/blob/main/PA1_ELVAMBUENA.ipynb) and download.
 
 ### HISTORY
-September 1, 2026 - Final touches made the final improvements and corrections to the code and README.
+September 2, 2026 - Final touches made the final improvements and corrections to the code and README.
 
 August 26, 2026 - README structure Created the overall structure and organization of the README.
 
